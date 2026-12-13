@@ -100,42 +100,58 @@
   <div class="page-eyebrow">Privacy &amp; terms</div>
   <h1 class="page-title">How your data is handled.</h1>
   <p class="page-lede">
-    This app is a personal hobby project, and it's built to know nothing about you. It
-    runs fully offline — once it's installed, it never contacts a server again. What
-    follows is the same thing said two ways — first plainly, then as the disclaimer that
-    has to exist for anyone using it for anything serious.
+    This app is a personal hobby project, and it's built to know as little about you as
+    possible. Every explainer ships inside the app and it works fully offline. From
+    version 1.1 it sends a few anonymous usage counts so I can tell which parts are worth
+    improving — nothing that says who you are. What follows is the same thing said two
+    ways — first plainly, then as the disclaimer that has to exist for anyone using it
+    for anything serious.
   </p>
-  <div class="effective">Last updated · 17 May 2026</div>
+  <div class="effective">Last updated · 13 December 2026</div>
 
   <!-- Privacy -->
 
   <section>
     <h2>What's collected</h2>
     <p>
-      Nothing. The app runs fully offline — once it's on your phone, it never makes a
-      network request. There's no API behind it, no account, no sign-in, no analytics SDK,
-      no tracking pixel, no advertising. I haven't installed any of that and I'm not
-      planning to. If that ever changes, this page changes too.
+      No account, no sign-in, no name, no email, no location, no contacts, no advertising
+      ID, no ads, no tracking pixel. I don't sell data and I don't share it with
+      advertisers or data brokers.
     </p>
     <p>
-      Every explainer — text and images — ships inside the app itself. Because nothing
-      leaves your phone, there's no IP address logged, no device ID, and no usage data
-      for anyone, including me, to collect.
+      From version 1.1, the app sends anonymous usage events to
+      <a class="inline" href="https://telemetrydeck.com/privacy/">TelemetryDeck</a>, a
+      privacy-focused analytics service based in the EU. The events are things like "the
+      app was opened", "a topic was opened" (which topic), "a quiz was finished" (the
+      score), and "a search was run" — only how long the search was and how many results
+      came back, never the words you typed. Each event carries the app version, iOS
+      version and your region setting.
+    </p>
+    <p>
+      To count returning readers without knowing who they are, the app makes a random ID
+      when it's installed. Only a one-way scrambled (hashed) form of it is sent, and
+      TelemetryDeck scrambles it again before storing it. It isn't linked to your Apple
+      ID, your name or any other app, and it's never used to track you across apps or
+      websites. Deleting the app deletes the ID.
+    </p>
+    <p>
+      Every explainer — text and images — still ships inside the app itself, and
+      everything works without a connection. If you're offline, the counts simply aren't
+      sent.
     </p>
   </section>
 
   <section>
     <h2>What I can see at the aggregate level</h2>
     <p>
-      I haven't built any analytics dashboards. The one place numbers show up is Apple's
-      App Store dashboard, which I didn't have to set up — it shows me download counts,
-      session counts, and crash reports. None of it is per-user trackable. Hopefully that
-      number is at least three (my wife and kids).
+      Two dashboards. Apple's App Store dashboard shows download counts, session counts
+      and crash reports. TelemetryDeck shows totals from the events above — for example,
+      how many people came back after a week, which topics are read most, and how often a
+      search finds nothing. Neither shows me who anyone is.
     </p>
     <p>
-      That's the entire visibility I have into who's using the app. I've never deployed
-      an iOS app before this, so there may be App Store metrics I haven't found yet —
-      if I find anything else worth mentioning, I'll add it here.
+      I use those numbers for one thing: deciding what to write and fix next. If what's
+      collected ever changes, this page changes first.
     </p>
   </section>
 
