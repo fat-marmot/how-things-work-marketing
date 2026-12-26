@@ -1,0 +1,20 @@
+{
+  "_about": "T13 web pilot: the 15 topics published as web pages. Titles match how people search. Built by tools/build_topics.py; edit this file, then rebuild.",
+  "topics": [
+    { "slug": "air-fryer", "title": "How does an air fryer work?", "short": "Air fryers" },
+    { "slug": "induction-cooktop", "title": "How does an induction cooktop work?", "short": "Induction cooktops" },
+    { "slug": "dishwasher", "title": "How does a dishwasher work?", "short": "Dishwashers" },
+    { "slug": "heat-pump", "title": "How does a heat pump work?", "short": "Heat pumps" },
+    { "slug": "solar-panels", "title": "How do solar panels work?", "short": "Solar panels" },
+    { "slug": "noise-cancelling", "title": "How does noise cancelling work?", "short": "Noise cancelling" },
+    { "slug": "wireless-charging", "title": "How does wireless charging work?", "short": "Wireless charging" },
+    { "slug": "touchscreen", "title": "How does a touchscreen work?", "short": "Touchscreens" },
+    { "slug": "face-id", "title": "How does Face ID work?", "short": "Face ID" },
+    { "slug": "gps", "title": "How does GPS work?", "short": "GPS" },
+    { "slug": "wifi", "title": "How does Wi-Fi work?", "short": "Wi-Fi" },
+    { "slug": "large-language-model", "title": "How do large language models work?", "short": "Large language models" },
+    { "slug": "fridge", "title": "How does a refrigerator work?", "short": "Refrigerators" },
+    { "slug": "electric-vehicle", "title": "How does an electric car work?", "short": "Electric cars" },
+    { "slug": "mri", "title": "How does an MRI scanner work?", "short": "MRI scanners" }
+  ]
+}
