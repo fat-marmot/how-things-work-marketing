@@ -646,7 +646,9 @@
     all the text, baked into the build and read from a local database on the device, so
     the writing works fully offline. The only thing it fetches over the network is the
     hero images, which stream from a CDN and cache on the device as you read. There's no
-    analytics and no tracking — nothing reporting your reading back to me. No droplet, no
+    tracking and nothing that says who you are; since version 1.1 the app sends a few
+    anonymous usage counts so I can see what's working (the
+    <a class="inline" href="privacy-terms.html">privacy page</a> lists them). No droplet, no
     Postgres, no Redis serving content. The recurring cost dropped to roughly nothing, and
     that is the point: I want the app to stay free, and a free app shouldn't quietly cost
     me money every month to keep running.
@@ -743,8 +745,8 @@
       <strong>Three steps, then it's the reader's.</strong> One server at home runs the
       pipeline and builds the app; the build carries every explainer inside it; the App
       Store hands it to readers. After that the writing reads offline — the only thing the
-      app fetches is the hero images, which stream from a CDN and cache as you go. No
-      analytics, no tracking, nothing reporting back. The dashed box is what's next:
+      app fetches is the hero images, which stream from a CDN and cache as you go, plus a
+      few anonymous usage counts. No tracking. The dashed box is what's next:
       over-the-air updates, so fresh topics could arrive without a fresh build.
     </p>
   </section>
